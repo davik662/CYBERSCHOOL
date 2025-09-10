@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSchool - IT Академия будущего</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Source+Code+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Matrix Background -->
+    <canvas id="matrix-canvas"></canvas>
+    
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <span class="logo-bracket">[</span>
+                <span class="logo-text">CyberSchool</span>
+                <span class="logo-bracket">]</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#programs" class="nav-link">Programs</a></li>
+                <li><a href="#facilities" class="nav-link">Facilities</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <div class="terminal-buttons">
+                        <div class="btn red"></div>
+                        <div class="btn yellow"></div>
+                        <div class="btn green"></div>
+                    </div>
+                    <span class="terminal-title">cyberschool@terminal:~$</span>
+                </div>
+                <div class="terminal-body">
+                    <p class="terminal-line">
+                        <span class="prompt">root@cyberschool:~$ </span>
+                        <span class="typed-text" data-text="Welcome to the future of education"></span>
+                    </p>
+                    <p class="terminal-line">
+                        <span class="prompt">root@cyberschool:~$ </span>
+                        <span class="typed-text" data-text="./init_learning_protocol.sh" data-delay="2000"></span>
+                    </p>
+                    <p class="terminal-line">
+                        <span class="status">>>> SYSTEM ONLINE <<<</span>
+                    </p>
+                </div>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">CYBERSCHOOL</span>
+                <span class="title-line">АКАДЕМИЯ IT</span>
+            </h1>
+            <p class="hero-subtitle">Готовим хакеров знаний для цифрового будущего</p>
+            <div class="hero-buttons">
+                <button class="btn-primary glitch" data-text="НАЧАТЬ ОБУЧЕНИЕ">НАЧАТЬ ОБУЧЕНИЕ</button>
+                <button class="btn-secondary">УЗНАТЬ БОЛЬШЕ</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">01.</span>
+                О НАШЕЙ ШКОЛЕ
+            </h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <div class="code-block">
+                        <div class="code-header">about.js</div>
+                        <pre><code>class CyberSchool {
+    constructor() {
+        this.mission = 'Подготовка IT-элиты';
+        this.vision = 'Школа будущего сегодня';
+        this.values = ['Инновации', 'Творчество', 'Технологии'];
+    }
+    
+    educate(student) {
+        return student.transform('future_ready');
+    }
+}</code></pre>
+                    </div>
+                    <p class="about-description">
+                        Мы не просто школа - мы лаборатория будущего, где каждый ученик становится 
+                        архитектором цифрового мира. Наши программы объединяют фундаментальное 
+                        образование с передовыми технологиями.
+                    </p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="500">0</div>
+                        <div class="stat-label">Выпускников в IT</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-label">Лет опыта</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="98">0</div>
+                        <div class="stat-label">% трудоустройства</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="50">0</div>
+                        <div class="stat-label">IT-лабораторий</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">02.</span>
+                ПРОГРАММЫ ОБУЧЕНИЯ
+            </h2>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="card-header">
+                        <div class="card-icon">🖥️</div>
+                        <h3>Веб-разработка</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>HTML, CSS, JavaScript, React, Node.js</p>
+                        <ul class="skills-list">
+                            <li>Frontend Development</li>
+                            <li>Backend Development</li>
+                            <li>Full-Stack Projects</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <button class="card-btn" data-program="web">ПОДРОБНЕЕ</button>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="card-header">
+                        <div class="card-icon">🤖</div>
+                        <h3>ИИ и ML</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Python, TensorFlow, Neural Networks</p>
+                        <ul class="skills-list">
+                            <li>Machine Learning</li>
+                            <li>Deep Learning</li>
+                            <li>Computer Vision</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <button class="card-btn" data-program="ai">ПОДРОБНЕЕ</button>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="card-header">
+                        <div class="card-icon">🔒</div>
+                        <h3>Кибербезопасность</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Ethical Hacking, Pentesting, Security</p>
+                        <ul class="skills-list">
+                            <li>Penetration Testing</li>
+                            <li>Network Security</li>
+                            <li>Incident Response</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <button class="card-btn" data-program="security">ПОДРОБНЕЕ</button>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="card-header">
+                        <div class="card-icon">📱</div>
+                        <h3>Мобильная разработка</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>React Native, Flutter, Swift, Kotlin</p>
+                        <ul class="skills-list">
+                            <li>iOS Development</li>
+                            <li>Android Development</li>
+                            <li>Cross-platform Apps</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <button class="card-btn" data-program="mobile">ПОДРОБНЕЕ</button>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="card-header">
+                        <div class="card-icon">☁️</div>
+                        <h3>Cloud Technologies</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>AWS, Azure, Docker, Kubernetes</p>
+                        <ul class="skills-list">
+                            <li>Cloud Architecture</li>
+                            <li>DevOps Practices</li>
+                            <li>Container Orchestration</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <button class="card-btn" data-program="cloud">ПОДРОБНЕЕ</button>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="card-header">
+                        <div class="card-icon">🎮</div>
+                        <h3>Game Development</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Unity, Unreal Engine, C#, C++</p>
+                        <ul class="skills-list">
+                            <li>3D Game Development</li>
+                            <li>Mobile Games</li>
+                            <li>VR/AR Applications</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <button class="card-btn" data-program="gamedev">ПОДРОБНЕЕ</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">03.</span>
+                НАШИ ЛАБОРАТОРИИ
+            </h2>
+            <div class="facilities-grid">
+                <div class="facility-card">
+                    <div class="facility-image" style="background-image: url('1.webp'); background-size: cover; background-position: center;">
+                        <div class="facility-overlay">
+                            <div class="facility-tech">
+                                <span>AI LAB</span>
+                                <span>NEURAL NETWORKS</span>
+                                <span>DEEP LEARNING</span>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Лаборатория ИИ</h3>
+                    <p>Мощные GPU-серверы для обучения нейронных сетей</p>
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-image" style="background-image: url('2.webp'); background-size: cover; background-position: center;">
+                        <div class="facility-overlay">
+                            <div class="facility-tech">
+                                <span>SECURITY</span>
+                                <span>PENTESTING</span>
+                                <span>FORENSICS</span>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Центр кибербезопасности</h3>
+                    <p>Изолированная среда для этичного хакинга</p>
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-image" style="background-image: url('3.jpg'); background-size: cover; background-position: center;">
+                        <div class="facility-overlay">
+                            <div class="facility-tech">
+                                <span>VR/AR</span>
+                                <span>3D MODELING</span>
+                                <span>METAVERSE</span>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>VR/AR Студия</h3>
+                    <p>Технологии виртуальной и дополненной реальности</p>
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-image" style="background-image: url('4.jpeg'); background-size: cover; background-position: center;">
+                        <div class="facility-overlay">
+                            <div class="facility-tech">
+                                <span>ROBOTICS</span>
+                                <span>IoT</span>
+                                <span>AUTOMATION</span>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Робототехника</h3>
+                    <p>Создание и программирование роботов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">04.</span>
+                СВЯЗАТЬСЯ С НАМИ
+            </h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-terminal">
+                        <div class="terminal-header">
+                            <span>contact@cyberschool</span>
+                        </div>
+                        <div class="terminal-content">
+                            <p><span class="prompt">></span> Адрес: Москва, ул. Технопарковая, 1</p>
+                            <p><span class="prompt">></span> Телефон: +7 (495) 123-45-67</p>
+                            <p><span class="prompt">></span> Email: info@cyberschool.ru</p>
+                            <p><span class="prompt">></span> Telegram: @cyberschool_bot</p>
+                            <p><span class="prompt">></span> Discord: CyberSchool Community</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required>
+                        <label for="name">Имя</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="program" name="program" required>
+                            <option value="">Выберите программу</option>
+                            <option value="web">Веб-разработка</option>
+                            <option value="ai">ИИ и ML</option>
+                            <option value="security">Кибербезопасность</option>
+                            <option value="mobile">Мобильная разработка</option>
+                            <option value="cloud">Cloud Technologies</option>
+                            <option value="gamedev">Game Development</option>
+                        </select>
+                        <label for="program">Программа</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" required></textarea>
+                        <label for="message">Сообщение</label>
+                    </div>
+                    <button type="submit" class="form-submit">
+                        <span>ОТПРАВИТЬ</span>
+                        <div class="submit-effect"></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>CyberSchool</h3>
+                    <p>Будущее начинается здесь</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Быстрые ссылки</h4>
+                    <ul>
+                        <li><a href="#about">О школе</a></li>
+                        <li><a href="#programs">Программы</a></li>
+                        <li><a href="#facilities">Лаборатории</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Социальные сети</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">GitHub</a>
+                        <a href="#" class="social-link">Telegram</a>
+                        <a href="#" class="social-link">Discord</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CyberSchool. Все права защищены. | Сделано с ❤️ для будущего</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Windows for Programs -->
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal-container">
+            <div class="modal-header">
+                <div class="modal-title-bar">
+                    <div class="modal-buttons">
+                        <div class="btn red"></div>
+                        <div class="btn yellow"></div>
+                        <div class="btn green"></div>
+                    </div>
+                    <span class="modal-title">Program Details</span>
+                </div>
+            </div>
+            <div class="modal-content">
+                <div class="modal-body">
+                    <!-- Content will be dynamically inserted here -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-close-btn">ЗАКРЫТЬ</button>
+                <button class="modal-enroll-btn">ЗАПИСАТЬСЯ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success/Error Messages -->
+    <div id="notification" class="notification hidden">
+        <div class="notification-content">
+            <div class="notification-icon"></div>
+            <div class="notification-text"></div>
+            <div class="notification-close">×</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
